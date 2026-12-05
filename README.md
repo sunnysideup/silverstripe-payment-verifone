@@ -8,11 +8,11 @@
 [![License](https://poser.pugx.org/sunnysideup/payment-verifone/license)](https://packagist.org/packages/sunnysideup/payment-verifone)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/payment-verifone/d/monthly)](https://packagist.org/packages/sunnysideup/payment-verifone)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/payment-verifone/classes.xhtml)
+### Outstanding issues (Silverstripe 6 review)
+
+- src/Connect.php: API endpoint and API key are placeholders (`YOUR_...`) and the class is an unfinished stub that uses die()/header()/exit instead of config and Silverstripe HTTP responses; no open redirect validation of the returned URL - minor.
 
 ## Requirements
 
